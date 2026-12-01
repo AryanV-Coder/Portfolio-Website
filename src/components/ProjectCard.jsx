@@ -37,6 +37,25 @@ const ProjectCard = ({ name, description, language, stars, forks, url, homepage,
   // Get project-specific emoji based on name
   const getProjectEmoji = (projectName) => {
     const lowerName = projectName.toLowerCase();
+
+    // Featured project-specific icons
+    if (lowerName.includes('sanjeevani')) return '🍀';
+    if (lowerName.includes('akatya')) return '🛡️';
+    if (lowerName.includes('jarvis')) return '🤖';
+    if (lowerName.includes('derma') || lowerName.includes('medical')) return '🩺';
+    if (lowerName.includes('safetrail')) return '🚨';
+    if (lowerName.includes('raasta')) return '📡';
+    if (lowerName.includes('stock')) return '📈';
+    if (lowerName.includes('drishti')) return '👁️';
+    if (lowerName.includes('caller') || lowerName.includes('calling')) return '📞';
+    if (lowerName.includes('bachat')) return '🌾';
+    if (lowerName.includes('spyai')) return '🕵️‍♂️';
+    if (lowerName.includes('moodify')) return '🎧';
+    if (lowerName.includes('commentor')) return '💬';
+    if (lowerName.includes('moodgenie')) return '🌈';
+    if (lowerName.includes('flavor')) return '🍽️';
+    if (lowerName.includes('sleep')) return '😴';
+    if (lowerName.includes('senasuraksha')) return '🛡️';
     
     // Web/Frontend projects
     if (lowerName.includes('portfolio') || lowerName.includes('website') || lowerName.includes('landing')) return '💼';
