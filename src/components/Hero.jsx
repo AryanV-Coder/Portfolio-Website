@@ -27,8 +27,8 @@ const Hero = () => {
           <div className="mb-8">
             <div className="inline-block mb-4">
               <div className="flex items-center gap-3 bg-dark-card border border-saffron/20 rounded-full px-5 py-2 shadow-lg">
-                <span className="text-3xl animate-bounce">👋</span>
-                <span className="text-text-secondary text-base font-medium">Hey, myself</span>
+                <span className="text-3xl animate-bounce">🙏🏼</span>
+                <span className="text-text-secondary text-base font-medium">Namaste, I am</span>
               </div>
             </div>
             

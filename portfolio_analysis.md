@@ -96,11 +96,11 @@ Portfolio_Website/
   - Glassmorphic background on scroll
 - **Sections**: Home, About, Projects, Journey, Resume, Contact
 
-### **3. Hero Section** 👋
+### **3. Hero Section** 🙏🏼
 - **Component**: [Hero.jsx](file:///Users/aryanvarshney/Desktop/Portfolio_Website/src/components/Hero.jsx)
 - **Content**:
   - Profile photo (circular with gradient border)
-  - Greeting: "Hey, myself"
+  - Greeting: "Namaste, I am"
   - Name: **Aryan Varshney** (gradient text)
   - Roles: AI/ML Engineer, AI Generalist, Full Stack Mobile App Developer
   - Location: B.Tech CSE @ JIIT Noida 🇮🇳
