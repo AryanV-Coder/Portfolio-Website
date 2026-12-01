@@ -208,22 +208,37 @@ const Projects = () => {
 
   // Vayu is first — fetched normally, then split off as spotlight
   const FEATURED_PROJECTS = useMemo(() => ({
-    'Vayu-InteractiveFaceRecognitionBot': {
+    'Vayu : InteractiveFaceRecognitionBot': {
       description: VAYU_META.catchyDescription,
       liveDemo: VAYU_META.liveDemo,
       topics: ['Python', 'DeepFace', 'FAISS', 'Silero VAD', 'Groq'],
     },
-    'Project-Sanjeevani': {
+    'Project Drishti : Swachh Bharat': {
+      description: 'End-to-end AI surveillance pipeline using YOLOv8, MediaPipe, DeepFace, and FAISS to detect public littering in real time and auto-dispatch e-challan notices! 👁️♻️',
+      liveDemo: 'https://drive.google.com/file/d/1DsdMDOpNsNDCIIkZ-i0hOZVK5RwnV_Nu/view',
+      topics: ['YOLOv8', 'DeepFace', 'FAISS', 'MediaPipe', 'Python'],
+    },
+    'Medical Diagnosis Tools': {
+      description: 'AI clinical assistant for Chest X-Ray diagnosis featuring disease detection, visual localization heatmaps over X-rays, and automated medical report drafting! 🩺🩻',
+      liveDemo: 'https://drive.google.com/file/d/1X7yuYM2ie2FDbV43EE0FeBHUg_kFFqE9/view?usp=sharing',
+      topics: ['PyTorch', 'Computer Vision', 'Explainable AI', 'Medical AI'],
+    },
+    'Stock Market Voice': {
+      description: 'Headless multilingual voice AI service initiating outbound portfolio briefing calls using Twilio Media Streams, Sarvam AI, Groq Llama 3.3, Silero VAD, and Supabase! 📈📞',
+      liveDemo: 'https://drive.google.com/file/d/1OKcF4y6uBEd34-OTAdjnRYOckaVYdJ1B/view?usp=drive_link',
+      topics: ['Twilio', 'Sarvam AI', 'Groq', 'Silero VAD', 'Supabase'],
+    },
+    'Project Sanjeevani': {
       description: 'Decentralized pharmaceutical cold-chain tracking & AI verification system combining Ethereum smart contracts, Tesseract OCR gauge inspection, FastAPI, and IPFS! 🍀⛓️',
       liveDemo: null,
       topics: ['Solidity', 'FastAPI', 'Tesseract OCR', 'IPFS', 'Ethers.js'],
     },
-    'Project-Akatya': {
+    'Project Akatya': {
       description: 'Ransomware-resilient host cybersecurity platform with a real-time heuristic kill-switch, RSA-2048 + AES-256-GCM cloud backups, and Section 65B forensic PDF reports! 🛡️🔐',
       liveDemo: null,
       topics: ['Python', 'FastAPI', 'Supabase', 'RSA/AES-GCM', 'Streamlit'],
     },
-    'JARVIS-SecretKeyExtraction': {
+    'JARVIS : SecretKeyExtraction': {
       description: 'Real-time AI voice & vision prompt-defense game where JARVIS sees you via webcam, roasts you live, and guards a secret key using Sarvam AI STT/TTS and Groq LLaMA Vision! 🤖🎙️',
       liveDemo: null,
       topics: ['Python', 'OpenCV', 'Silero VAD', 'Sarvam AI', 'Groq Vision'],
@@ -238,32 +253,17 @@ const Projects = () => {
       liveDemo: null,
       topics: ['Django', 'Python', 'Leaflet.js', 'SQLite', 'Geolocation'],
     },
-    'Medical-Diagnosis-Tools': {
-      description: 'AI clinical assistant for Chest X-Ray diagnosis featuring disease detection, visual localization heatmaps over X-rays, and automated medical report drafting! 🩺🩻',
-      liveDemo: 'https://medical-diagnosis-tools.vercel.app',
-      topics: ['PyTorch', 'Computer Vision', 'Explainable AI', 'Medical AI'],
-    },
-    'RAASTA-App': {
+    'RAASTA App': {
       description: 'Raksha automatic distress detection wearable platform with live ESP32-C3 IMU/heart-rate telemetry, BLE survival mesh relay, and real-time responder map dashboard! 📡🛡️',
       liveDemo: 'https://raasta-six.vercel.app',
       topics: ['React', 'TypeScript', 'Supabase', 'Tailwind CSS', 'IoT'],
-    },
-    'StockMarketVoice': {
-      description: 'Headless multilingual voice AI service initiating outbound portfolio briefing calls using Twilio Media Streams, Sarvam AI, Groq Llama 3.3, Silero VAD, and Supabase! 📈📞',
-      liveDemo: 'https://stock-market-voice.vercel.app',
-      topics: ['Twilio', 'Sarvam AI', 'Groq', 'Silero VAD', 'Supabase'],
-    },
-    'ProjectDrishti-SwachhBharat': {
-      description: 'End-to-end AI surveillance pipeline using YOLOv8, MediaPipe, DeepFace, and FAISS to detect public littering in real time and auto-dispatch e-challan notices! 👁️♻️',
-      liveDemo: 'https://drive.google.com/file/d/1DsdMDOpNsNDCIIkZ-i0hOZVK5RwnV_Nu/view',
-      topics: ['YOLOv8', 'DeepFace', 'FAISS', 'MediaPipe', 'Python'],
     },
     'CallerAPI': {
       description: 'General-purpose multilingual AI outbound voice calling API via Twilio with real-time barge-in detection, LLM call summaries, sentiment analysis, and webhook support! 📞⚡',
       liveDemo: 'https://caller-api.vercel.app',
       topics: ['FastAPI', 'Twilio', 'Sarvam AI', 'Groq', 'WebSockets'],
     },
-    'BachatBhaiya': {
+    'Bachat Bhaiya': {
       description: 'AI-powered gamified financial literacy RPG built with Flutter, Flame Engine, FastAPI, and Google Generative AI to teach savings and planning through village simulation! 🌾🎮',
       liveDemo: null,
       topics: ['Flutter', 'Flame', 'FastAPI', 'Gemini AI', 'LangChain'],
@@ -278,32 +278,32 @@ const Projects = () => {
       liveDemo: null,
       topics: ['Python', 'Twilio', 'Gemini AI', 'WebSockets'],
     },
-    'Moodify-1.0': {
+    'Moodify 1.0': {
       description: 'AI-powered mood-based music recommendation system that analyzes your facial expressions and recommends personalized songs matching your emotional state! 🎧😊',
       liveDemo: 'https://moodify-aat.vercel.app/',
       topics: ['JavaScript', 'FastAPI', 'Computer Vision', 'Music AI'],
     },
-    'AI-Powered-Commentor': {
+    'AI Powered Commentor': {
       description: 'Select your mood, upload a photo, and get AI-generated witty comments instantly - built with Streamlit and Gemini API for fun social interactions! 💬📸',
       liveDemo: 'https://ai-powered-commenter.streamlit.app/',
       topics: ['Python', 'Streamlit', 'Gemini API'],
     },
-    'MoodGenie': {
+    'Mood Genie': {
       description: 'Your emotional AI companion Flutter app with AI-generated mood responses, auto-generated summaries, and local Hive storage for private journaling! 🌈💭',
       liveDemo: 'https://drive.google.com/file/d/1bS43TN5nnJhanVEdiFTTMrBMrcnqcFUS/view?usp=sharing',
       topics: ['Flutter', 'Dart', 'Hive', 'Gemini AI'],
     },
-    'FlavorMatch': {
+    'Flavor Match': {
       description: 'Family food recommendation system tracking preferences and suggesting personalized dishes - solving "What\'s for dinner?" with smart database insights! 🍽️👨‍👩‍👧‍👦',
       liveDemo: 'https://flavor-match-aat.vercel.app',
       topics: ['HTML', 'JavaScript', 'Recommendations'],
     },
-    'SleepDebtPredictor': {
+    'Sleep Debt Predictor': {
       description: 'Web system using Linear Regression and Gemini AI to analyze facial fatigue indicators and predict sleep hours needed to recover from sleep debt! 😴📊',
       liveDemo: 'https://sleep-debt-predictor.vercel.app/',
       topics: ['Scikit-Learn', 'Gemini AI', 'Python', 'React'],
     },
-    'SenaSuraksha': {
+    'Sena Suraksha': {
       description: 'Innovative security and safety solution empowering protection with smart technology for a safer tomorrow! 🛡️🚨',
       liveDemo: null,
       topics: ['Security', 'Smart Tech'],
