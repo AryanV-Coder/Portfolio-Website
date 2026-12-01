@@ -2,8 +2,15 @@ import React, { useState } from 'react';
 import { FaGithub, FaExternalLinkAlt, FaInfoCircle } from 'react-icons/fa';
 import './ProjectCard.css';
 
-const ProjectCard = ({ name, description, language, stars, forks, url, homepage, topics, index }) => {
+const ProjectCard = ({ name, displayName, description, language, stars, forks, url, homepage, topics, index }) => {
   const [flipped, setFlipped] = useState(false);
+
+  const formattedTitle = displayName || name
+    .replace(/-/g, ' ')
+    .replace(/_/g, ' ')
+    .split(' ')
+    .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(' ');
 
   const handleFlip = () => {
     setFlipped(!flipped);
@@ -162,9 +169,7 @@ const ProjectCard = ({ name, description, language, stars, forks, url, homepage,
               </div>
               <div>
                 <h3 className="text-lg font-bold text-text-primary">
-                  {name.replace(/-/g, ' ').replace(/_/g, ' ').split(' ').map(word => 
-                    word.charAt(0).toUpperCase() + word.slice(1)
-                  ).join(' ')}
+                  {formattedTitle}
                 </h3>
                 {language && (
                   <div className="flex items-center gap-1 text-sm" style={{ color: theme.accent }}>
@@ -266,9 +271,7 @@ const ProjectCard = ({ name, description, language, stars, forks, url, homepage,
                 {theme.icon}
               </div>
               <h3 className="text-lg font-bold text-text-primary">
-                {name.replace(/-/g, ' ').replace(/_/g, ' ').split(' ').map(word => 
-                  word.charAt(0).toUpperCase() + word.slice(1)
-                ).join(' ')}
+                {formattedTitle}
               </h3>
             </div>
             <button 
