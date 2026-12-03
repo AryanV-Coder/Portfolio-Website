@@ -50,16 +50,16 @@ const Hero = () => {
 
             <div className="flex flex-wrap gap-2.5 items-center justify-center md:justify-start mt-3">
               <span className="px-3.5 py-1.5 bg-dark-card border border-green/30 rounded-full text-text-secondary text-sm font-medium">
-                🏆 <span className="text-green font-semibold">RIDEHack’26</span> (Winner)
+                <span className="text-green font-semibold">RIDEHack’26</span> (Winner)
               </span>
               <span className="px-3.5 py-1.5 bg-dark-card border border-saffron/30 rounded-full text-text-secondary text-sm font-medium">
-                ⭐ <span className="text-saffron font-semibold">Keploy API Fellowship</span> Top 1%
+                <span className="text-saffron font-semibold">Keploy API Fellowship</span> Top 1%
               </span>
               <span className="px-3.5 py-1.5 bg-dark-card border border-white/25 rounded-full text-text-secondary text-sm font-medium">
-                💼 Top Intern at <span className="text-white font-semibold">EduLinkUp</span>
+                Top Intern at <span className="text-white font-semibold">EduLinkUp</span>
               </span>
               <span className="px-3.5 py-1.5 bg-dark-card border border-saffron/30 rounded-full text-text-secondary text-sm font-medium">
-                🚀 <span className="text-saffron font-semibold">GSSoC ’24 &amp; ’25</span>
+                <span className="text-saffron font-semibold">GSSoC ’24 &amp; ’25</span>
               </span>
             </div>
           </div>
