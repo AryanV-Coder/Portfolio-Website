@@ -39,20 +39,25 @@ const Hero = () => {
             </h1>
             
             <div className="flex flex-wrap gap-3 items-center justify-center md:justify-start mt-4">
-              <span className="px-4 py-2 bg-saffron/10 border border-saffron/30 rounded-lg text-saffron font-semibold text-lg">
-                AI/ML Engineer
+              <span className="px-4 py-2 bg-saffron/10 border border-saffron/30 rounded-lg text-saffron font-semibold text-base md:text-lg">
+                AI/ML &amp; Full-Stack Developer
               </span>
               <span className="text-text-muted text-lg">•</span>
-              <span className="px-4 py-2 bg-white/10 border border-white/30 rounded-lg text-white font-semibold text-lg">
-                AI Generalist
+              <span className="px-4 py-2 bg-white/10 border border-white/30 rounded-lg text-white font-semibold text-base md:text-lg">
+                Deep Learning &amp; Generative AI
               </span>
               <span className="text-text-muted text-lg">•</span>
-              <span className="px-4 py-2 bg-green/10 border border-green/30 rounded-lg text-green font-semibold text-lg">
-                Full Stack Mobile App Developer
+              <span className="px-4 py-2 bg-green/10 border border-green/30 rounded-lg text-green font-semibold text-base md:text-lg">
+                JIIT’28 🇮🇳
               </span>
-              <span className="text-text-muted text-lg hidden sm:inline">•</span>
-              <span className="text-text-secondary text-lg">
-                B.Tech CSE @ <span className="text-green font-semibold">JIIT Noida</span> 🇮🇳
+            </div>
+
+            <div className="flex flex-wrap gap-2.5 items-center justify-center md:justify-start mt-3">
+              <span className="px-3.5 py-1.5 bg-dark-card border border-saffron/30 rounded-full text-text-secondary text-sm font-medium">
+                🚀 <span className="text-saffron font-semibold">GSSoC ’24 &amp; ’25</span>
+              </span>
+              <span className="px-3.5 py-1.5 bg-dark-card border border-green/30 rounded-full text-text-secondary text-sm font-medium">
+                🏆 <span className="text-green font-semibold">RIDEHack’26</span> Top 22
               </span>
             </div>
           </div>
@@ -60,14 +65,15 @@ const Hero = () => {
           {/* Description */}
           <div className="mb-8 space-y-4 text-text-secondary">
             <p className="text-lg leading-relaxed max-w-2xl">
-              I'm a <span className="text-saffron font-semibold">tech enthusiast</span> who believes AI isn't just about algorithms—
-              it's about <span className="text-green font-semibold">solving real problems</span> and making life easier! 🎯
+              B.Tech CSE undergraduate at <span className="text-saffron font-semibold">JIIT’28</span> specializing in{' '}
+              <span className="text-white font-semibold">Deep Learning, Generative AI, and Full-Stack Development</span>—building
+              intelligent, end-to-end systems that solve real-world problems.
             </p>
             
             <p className="text-lg leading-relaxed max-w-2xl">
-              When I'm not coding intelligent systems, you'll find me experimenting with new APIs, 
-              automating everything that moves, or dreaming up ways to use technology for 
-              <span className="text-saffron font-semibold"> India's growth</span> 🇮🇳. 
+              From contributing to open source in <span className="text-saffron font-semibold">GSSoC ’24 &amp; ’25</span> to
+              finishing <span className="text-green font-semibold">Top 22 at RIDEHack’26</span>, I’m developing skills that will help me take{' '}
+              <span className="text-saffron font-semibold">India</span> to heights never seen before 🇮🇳.
             </p>
             
             <p className="text-base leading-relaxed max-w-2xl italic">
