@@ -40,24 +40,26 @@ const Hero = () => {
             
             <div className="flex flex-wrap gap-3 items-center justify-center md:justify-start mt-4">
               <span className="px-4 py-2 bg-saffron/10 border border-saffron/30 rounded-lg text-saffron font-semibold text-base md:text-lg">
-                AI/ML &amp; Full-Stack Developer
+                Deep Learning &amp; Generative AI Engineer
               </span>
-              <span className="text-text-muted text-lg">•</span>
-              <span className="px-4 py-2 bg-white/10 border border-white/30 rounded-lg text-white font-semibold text-base md:text-lg">
-                Deep Learning &amp; Generative AI
-              </span>
-              <span className="text-text-muted text-lg">•</span>
+              <span className="text-text-muted text-lg hidden sm:inline">•</span>
               <span className="px-4 py-2 bg-green/10 border border-green/30 rounded-lg text-green font-semibold text-base md:text-lg">
-                JIIT’28 🇮🇳
+                Full-Stack Developer
               </span>
             </div>
 
             <div className="flex flex-wrap gap-2.5 items-center justify-center md:justify-start mt-3">
+              <span className="px-3.5 py-1.5 bg-dark-card border border-green/30 rounded-full text-text-secondary text-sm font-medium">
+                🏆 <span className="text-green font-semibold">RIDEHack’26</span> (Winner)
+              </span>
+              <span className="px-3.5 py-1.5 bg-dark-card border border-saffron/30 rounded-full text-text-secondary text-sm font-medium">
+                ⭐ <span className="text-saffron font-semibold">Keploy API Fellowship</span> Top 1%
+              </span>
+              <span className="px-3.5 py-1.5 bg-dark-card border border-white/25 rounded-full text-text-secondary text-sm font-medium">
+                💼 Top Intern at <span className="text-white font-semibold">EduLinkUp</span>
+              </span>
               <span className="px-3.5 py-1.5 bg-dark-card border border-saffron/30 rounded-full text-text-secondary text-sm font-medium">
                 🚀 <span className="text-saffron font-semibold">GSSoC ’24 &amp; ’25</span>
-              </span>
-              <span className="px-3.5 py-1.5 bg-dark-card border border-green/30 rounded-full text-text-secondary text-sm font-medium">
-                🏆 <span className="text-green font-semibold">RIDEHack’26</span> Top 22
               </span>
             </div>
           </div>
@@ -65,19 +67,17 @@ const Hero = () => {
           {/* Description */}
           <div className="mb-8 space-y-4 text-text-secondary">
             <p className="text-lg leading-relaxed max-w-2xl">
-              B.Tech CSE undergraduate at <span className="text-saffron font-semibold">JIIT’28</span> specializing in{' '}
-              <span className="text-white font-semibold">Deep Learning, Generative AI, and Full-Stack Development</span>—building
-              intelligent, end-to-end systems that solve real-world problems.
+              I am a Computer Science undergraduate at <span className="text-saffron font-semibold">JIIT Noida</span> working as a{' '}
+              <span className="text-white font-semibold">Deep Learning &amp; Generative AI Engineer</span> and{' '}
+              <span className="text-green font-semibold">Full-Stack Developer</span>, building practical software and intelligent systems across web, mobile, and backend architectures.
             </p>
             
             <p className="text-lg leading-relaxed max-w-2xl">
-              From contributing to open source in <span className="text-saffron font-semibold">GSSoC ’24 &amp; ’25</span> to
-              finishing <span className="text-green font-semibold">Top 22 at RIDEHack’26</span>, I’m developing skills that will help me take{' '}
+              My experience includes being a <span className="text-green font-semibold">winner at RIDEHack’26, selected for the funding round</span>,
+              ranking among the <span className="text-saffron font-semibold">top 1% in the Keploy API Fellowship Programme</span>, serving as one of the{' '}
+              <span className="text-white font-semibold">top interns at EduLinkUp</span>, and contributing to{' '}
+              <span className="text-saffron font-semibold">GSSoC ’24 &amp; ’25</span>. I am committed to developing skills that will help me take{' '}
               <span className="text-saffron font-semibold">India</span> to heights never seen before 🇮🇳.
-            </p>
-            
-            <p className="text-base leading-relaxed max-w-2xl italic">
-              <span className="text-text-primary">"Why do it manually when you can automate it?"</span>
             </p>
           </div>
 
