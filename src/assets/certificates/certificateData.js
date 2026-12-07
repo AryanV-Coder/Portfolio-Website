@@ -39,8 +39,24 @@ const certificateMetadata = {
         description: 'Certificate of participation in Keploy API Fellowship Program, focused on API testing and development. Recognized by Neha Gupta, CEO of Keploy.io.',
         credentialUrl: '#',
         skills: ['API Development', 'API Testing', 'Keploy', 'Software Testing', 'Backend Development']
+    },
+    5: {
+        title: 'Certificate of Appreciation — Keploy API Fellowship Program',
+        issuer: 'JIIT Noida (Dean of Students)',
+        date: 'February 2026',
+        description: 'Certificate of Appreciation (No. JIIT/DOS/2026/0024) awarded by Jaypee Institute of Information Technology, Noida for extracurricular achievement and participation in the Keploy API Fellowship Program.',
+        credentialUrl: '#',
+        skills: ['Keploy API Fellowship', 'API Development', 'JIIT Noida', 'Recognition']
+    },
+    6: {
+        title: 'BITBOX 6.0 — Certificate of Contribution',
+        issuer: 'GDG On Campus, JIIT Sector 128',
+        date: 'April 2026',
+        description: 'Certificate of Contribution for successfully volunteering in BITBOX 6.0, a 12-hour hackathon conducted by Google Developer Groups On Campus at Jaypee Institute of Information Technology, Sector-128, Noida on 18 April 2026.',
+        credentialUrl: 'https://verification.givemycertificate.com/v/facbd247-63f3-4ad0-9428-7eefa91a7e8d',
+        skills: ['BITBOX 6.0', 'GDG On Campus', 'Hackathon', 'Volunteering', 'Community']
     }
-    // Add more certificates as Certificate_5, Certificate_6, etc.
+    // Add more certificates as Certificate_7, Certificate_8, etc.
 };
 
 export default certificateMetadata;
