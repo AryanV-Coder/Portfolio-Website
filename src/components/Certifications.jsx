@@ -126,7 +126,7 @@ const Certifications = () => {
                                                             <img
                                                                 src={cert.image}
                                                                 alt={cert.title}
-                                                                className="w-full h-full object-cover rounded-lg"
+                                                                className="w-full h-full object-contain rounded-lg"
                                                             />
                                                             <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center rounded-lg">
                                                                 <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-saffron text-text-dark px-4 py-2 rounded-lg font-semibold">
@@ -144,30 +144,30 @@ const Certifications = () => {
 
                                                 {/* Certificate Details */}
                                                 <div className="cert-details">
-                                                    <h3 className="text-xl md:text-2xl font-bold text-text-primary mb-2">
+                                                    <h3 className="text-base md:text-lg font-bold text-text-primary mb-1.5 leading-snug">
                                                         {cert.title}
                                                     </h3>
 
-                                                    <div className="flex items-center gap-2 mb-3">
-                                                        <span className="px-3 py-1 bg-saffron/10 border border-saffron/30 rounded-full text-saffron text-sm font-semibold">
+                                                    <div className="flex flex-wrap items-center gap-2 mb-2">
+                                                        <span className="px-2.5 py-0.5 bg-saffron/10 border border-saffron/30 rounded-full text-saffron text-xs font-semibold">
                                                             {cert.issuer}
                                                         </span>
-                                                        <span className="text-text-secondary text-sm">
+                                                        <span className="text-text-secondary text-xs">
                                                             • {cert.date}
                                                         </span>
                                                     </div>
 
-                                                    <p className="text-text-secondary text-sm leading-relaxed mb-4">
+                                                    <p className="text-text-secondary text-xs leading-snug mb-2.5">
                                                         {cert.description}
                                                     </p>
 
                                                     {/* Skills Tags */}
                                                     {cert.skills && cert.skills.length > 0 && (
-                                                        <div className="flex flex-wrap gap-2">
+                                                        <div className="flex flex-wrap gap-1.5">
                                                             {cert.skills.map((skill, idx) => (
                                                                 <span
                                                                     key={idx}
-                                                                    className="px-2 py-1 text-xs bg-green/10 border border-green/30 rounded text-green font-medium"
+                                                                    className="px-2 py-0.5 text-[11px] bg-green/10 border border-green/30 rounded text-green font-medium"
                                                                 >
                                                                     {skill}
                                                                 </span>
