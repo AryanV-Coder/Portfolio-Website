@@ -22,22 +22,30 @@ function App() {
   };
 
   useEffect(() => {
-    // Fade-in animation on scroll
+    const sections = document.querySelectorAll('.fade-in-section');
+
+    // Fallback if IntersectionObserver is unavailable
+    if (typeof IntersectionObserver === 'undefined') {
+      sections.forEach(section => section.classList.add('is-visible'));
+      return;
+    }
+
+    // Use threshold 0 so tall sections on mobile (like Projects) still trigger visibility
     const observerOptions = {
-      threshold: 0.1,
-      rootMargin: '0px 0px -50px 0px'
+      threshold: 0,
+      rootMargin: '0px'
     };
 
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
         }
       });
     }, observerOptions);
 
     // Observe all sections with fade-in-section class
-    const sections = document.querySelectorAll('.fade-in-section');
     sections.forEach(section => observer.observe(section));
 
     return () => {
