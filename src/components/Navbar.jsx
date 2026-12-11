@@ -74,16 +74,27 @@ const Navbar = () => {
           </div>
 
           {/* Desktop Navigation */}
-          <div className="navbar-menu desktop-menu">
-            {navItems.map((item) => (
-              <button
-                key={item.id}
-                onClick={() => scrollToSection(item.id)}
-                className={`nav-item ${activeSection === item.id ? 'active' : ''}`}
-              >
-                <span className="nav-label">{item.label}</span>
-              </button>
-            ))}
+          <div className="desktop-menu-wrap">
+            <div className="navbar-menu desktop-menu">
+              {navItems.slice(0, -1).map((item) => (
+                <button
+                  key={item.id}
+                  onClick={() => scrollToSection(item.id)}
+                  className={`nav-item ${activeSection === item.id ? 'active' : ''}`}
+                >
+                  <span className="nav-dot" aria-hidden="true"></span>
+                  <span className="nav-label">{item.label}</span>
+                </button>
+              ))}
+            </div>
+
+            <button
+              onClick={() => scrollToSection('contact')}
+              className={`nav-cta ${activeSection === 'contact' ? 'active' : ''}`}
+            >
+              <span className="nav-cta-pulse" aria-hidden="true"></span>
+              <span>Contact</span>
+            </button>
           </div>
 
           {/* Mobile Menu Toggle */}
