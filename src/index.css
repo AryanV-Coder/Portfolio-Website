@@ -181,3 +181,26 @@ code {
 .animate-tricolor-burst {
   animation: tricolor-burst 0.6s ease-out forwards;
 }
+
+/* Constant-speed continuous border flow */
+@keyframes heroBorderFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.hero-border-flow {
+  background: linear-gradient(
+    90deg,
+    #F97316 0%,
+    rgba(255, 255, 255, 0.5) 25%,
+    #22C55E 50%,
+    rgba(255, 255, 255, 0.5) 75%,
+    #F97316 100%
+  );
+  background-size: 200% 100%;
+  animation: heroBorderFlow 8s linear infinite;
+}

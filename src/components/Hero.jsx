@@ -82,18 +82,9 @@ const Hero = () => {
             </span>
           </div>
 
-          {/* Highlighted Slim Achievements Frame with Continuous Moving Border */}
-          <div className="relative inline-block p-[1.5px] rounded-xl overflow-hidden shadow-[0_0_22px_rgba(249,115,22,0.12)] mb-7">
-            <span
-              className="pointer-events-none absolute left-1/2 top-1/2 w-[220%] aspect-square -translate-x-1/2 -translate-y-1/2"
-              style={{
-                background:
-                  'conic-gradient(from 0deg, #F97316 0deg, rgba(255,255,255,0.5) 70deg, #22C55E 140deg, transparent 210deg, transparent 360deg)',
-                animation: 'spin 6s linear infinite',
-              }}
-              aria-hidden="true"
-            />
-            <div className="relative z-10 flex flex-wrap items-center justify-center md:justify-start gap-x-3 gap-y-1 px-4 py-1.5 rounded-[10.5px] bg-dark-card/95 text-xs sm:text-sm">
+          {/* Highlighted Slim Achievements Frame with Constant-Speed Moving Border */}
+          <div className="inline-block max-w-full p-[1.5px] rounded-xl hero-border-flow shadow-[0_0_22px_rgba(249,115,22,0.12)] mb-7">
+            <div className="flex flex-wrap items-center justify-center md:justify-start gap-x-3 gap-y-1 px-4 py-1.5 rounded-[10.5px] bg-dark-card/95 text-xs sm:text-sm">
               <span className="font-medium text-text-primary">
                 RIDEHack’26 <span className="text-text-secondary">Winner</span>
               </span>

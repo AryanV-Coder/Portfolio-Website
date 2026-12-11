@@ -352,6 +352,8 @@
   opacity: 1;
   transform: translateY(0) scale(1);
   pointer-events: auto;
+  max-height: calc(100vh - 5rem);
+  overflow-y: auto;
 }
 
 .mobile-menu-header {
