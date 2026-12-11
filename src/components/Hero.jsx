@@ -90,7 +90,7 @@ const Hero = () => {
               </span>
               <span className="text-saffron/60">•</span>
               <span className="font-medium text-text-primary">
-                Keploy Fellowship <span className="text-text-secondary">Top 1%</span>
+                Keploy API Fellowship <span className="text-text-secondary">Top 1%</span>
               </span>
               <span className="text-white/35">•</span>
               <span className="font-medium text-text-primary">
@@ -114,7 +114,7 @@ const Hero = () => {
             <p className="text-base sm:text-lg leading-relaxed">
               My experience includes being a <span className="text-text-primary font-medium">winner at RIDEHack’26, selected for the funding round</span>,
               ranking among the <span className="text-text-primary font-medium">top 1% in the Keploy API Fellowship Programme</span>, serving as one of the{' '}
-              <span className="text-text-primary font-medium">top interns at EduLinkUp</span>, and contributing to{' '}
+              <span className="text-text-primary font-medium">top interns at EduLinkUp</span>, and selected as a contributor in{' '}
               <span className="text-text-primary font-medium">GSSoC ’24 &amp; ’25</span>. I am committed to developing skills that will help me take{' '}
               <span className="text-text-primary font-medium">India</span> to heights never seen before 🇮🇳.
             </p>
