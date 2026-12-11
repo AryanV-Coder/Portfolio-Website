@@ -82,15 +82,34 @@ const Hero = () => {
             </span>
           </div>
 
-          {/* Unified Credentials Strip */}
-          <div className="inline-flex flex-wrap items-center justify-center md:justify-start gap-x-3 gap-y-1.5 px-4 py-2 bg-dark-card/50 border border-white/10 rounded-xl text-xs sm:text-sm text-text-secondary font-medium mb-7">
-            <span>RIDEHack’26 (Winner)</span>
-            <span className="text-white/25">•</span>
-            <span>Keploy API Fellowship Top 1%</span>
-            <span className="text-white/25">•</span>
-            <span>Top Intern at EduLinkUp</span>
-            <span className="text-white/25">•</span>
-            <span>GSSoC ’24 &amp; ’25</span>
+          {/* Highlighted Slim Achievements Frame with Continuous Moving Border */}
+          <div className="relative inline-block p-[1.5px] rounded-xl overflow-hidden shadow-[0_0_22px_rgba(249,115,22,0.12)] mb-7">
+            <span
+              className="pointer-events-none absolute left-1/2 top-1/2 w-[220%] aspect-square -translate-x-1/2 -translate-y-1/2"
+              style={{
+                background:
+                  'conic-gradient(from 0deg, #F97316 0deg, rgba(255,255,255,0.5) 70deg, #22C55E 140deg, transparent 210deg, transparent 360deg)',
+                animation: 'spin 6s linear infinite',
+              }}
+              aria-hidden="true"
+            />
+            <div className="relative z-10 flex flex-wrap items-center justify-center md:justify-start gap-x-3 gap-y-1 px-4 py-1.5 rounded-[10.5px] bg-dark-card/95 text-xs sm:text-sm">
+              <span className="font-medium text-text-primary">
+                RIDEHack’26 <span className="text-text-secondary">Winner</span>
+              </span>
+              <span className="text-saffron/60">•</span>
+              <span className="font-medium text-text-primary">
+                Keploy Fellowship <span className="text-text-secondary">Top 1%</span>
+              </span>
+              <span className="text-white/35">•</span>
+              <span className="font-medium text-text-primary">
+                EduLinkUp <span className="text-text-secondary">Top Intern</span>
+              </span>
+              <span className="text-green/60">•</span>
+              <span className="font-medium text-text-primary">
+                GSSoC <span className="text-text-secondary">’24 &amp; ’25</span>
+              </span>
+            </div>
           </div>
 
           {/* Description (Single-Color Emphasis) */}
