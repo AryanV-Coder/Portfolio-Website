@@ -56,20 +56,21 @@
 
 .orbit-item {
   position: absolute;
-  width: 50px;
-  height: 50px;
+  width: 44px;
+  height: 44px;
   display: flex;
   align-items: center;
   justify-content: center;
   background-color: #151515;
+  border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 50%;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-  transition: transform 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+  transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
 .orbit-item svg {
-  width: 80%;
-  height: 80%;
+  width: 65%;
+  height: 65%;
 }
 
 .orbit-item:hover {
